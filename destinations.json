@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Goa",
+    "state": "Goa",
+    "best_months": "November to February",
+    "interests": ["beaches", "nightlife", "food", "heritage"],
+    "daily_budget_inr": 3500,
+    "description": "A coastal destination known for beaches, Portuguese heritage and seafood."
+  },
+  {
+    "name": "Jaipur",
+    "state": "Rajasthan",
+    "best_months": "October to March",
+    "interests": ["history", "architecture", "shopping", "food"],
+    "daily_budget_inr": 3000,
+    "description": "The Pink City offers forts, palaces, bazaars and Rajasthani cuisine."
+  },
+  {
+    "name": "Manali",
+    "state": "Himachal Pradesh",
+    "best_months": "March to June and October to February",
+    "interests": ["mountains", "adventure", "nature", "snow"],
+    "daily_budget_inr": 3200,
+    "description": "A Himalayan town popular for mountain scenery and adventure activities."
+  },
+  {
+    "name": "Varanasi",
+    "state": "Uttar Pradesh",
+    "best_months": "October to March",
+    "interests": ["spirituality", "history", "culture", "food"],
+    "daily_budget_inr": 2200,
+    "description": "An ancient city known for the Ganges ghats, temples and cultural traditions."
+  },
+  {
+    "name": "Munnar",
+    "state": "Kerala",
+    "best_months": "September to March",
+    "interests": ["nature", "tea", "mountains", "relaxation"],
+    "daily_budget_inr": 2800,
+    "description": "A hill station famous for tea plantations, cool weather and green landscapes."
+  },
+  {
+    "name": "Mumbai",
+    "state": "Maharashtra",
+    "best_months": "November to February",
+    "interests": ["city", "food", "nightlife", "film", "shopping"],
+    "daily_budget_inr": 5000,
+    "description": "India's financial and film capital, with colonial landmarks and street food."
+  }
+]
